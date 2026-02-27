@@ -1,0 +1,5 @@
+{
+  "name": "MindGuard: Mental Health Companion",
+  "description": "A comprehensive mental health support platform featuring AI-driven guidance, emergency assistance, hospital booking, and health tracking.",
+  "requestFramePermissions": ["geolocation"]
+}
